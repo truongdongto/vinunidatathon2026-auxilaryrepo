@@ -1,0 +1,47 @@
+Loading raw tables...
+Loaded in 1.1s. orders=646945, oi=714669, customers=121930, products=2412
+Date range: 2012-07-04 00:00:00 → 2024-07-01 00:00:00 (4381 days)
+
+[1] Daily signups...
+  signup days: 3941, total signups: 121930
+
+[2] Buyer demographics...
+/Users/macaz/DATATHON-VINUNI/datathon-2026-round-1/build_v5_features.py:39: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  buyer_daily = oc.groupby('order_date').apply(daily_buyer_agg).reset_index()
+  buyer_daily shape: (3833, 3)
+        Date  n_unique_buyers  pct_female_buyers
+0 2012-07-04            161.0           0.512346
+1 2012-07-05             97.0           0.463918
+2 2012-07-06             93.0           0.473118
+
+[3] Product category mix per day...
+/Users/macaz/DATATHON-VINUNI/datathon-2026-round-1/build_v5_features.py:61: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  prod_daily = oi_p.groupby('order_date').apply(daily_product_agg).reset_index()
+  prod_daily shape: (3833, 4)
+        Date  pct_streetwear_share  pct_outdoor_share  avg_cogs_per_unit
+0 2012-07-04              0.715573           0.221364        5126.114787
+1 2012-07-05              0.675234           0.224299        5024.720172
+2 2012-07-06              0.734694           0.174603        5708.918012
+
+[4] Combine + lag365 + roll30/90...
+  v5 new features (12):
+    n_signups_lag365: na=365, mean=30.3018
+    n_signups_roll90: na=1, mean=27.8128
+    n_unique_buyers_lag365: na=365, mean=159.8272
+    n_unique_buyers_roll90: na=1, mean=148.2688
+    pct_female_buyers_lag365: na=365, mean=0.4905
+    pct_female_buyers_roll90: na=1, mean=0.4912
+    pct_streetwear_share_lag365: na=365, mean=0.5307
+    pct_streetwear_share_roll90: na=1, mean=0.4928
+    pct_outdoor_share_lag365: na=365, mean=0.3354
+    pct_outdoor_share_roll90: na=1, mean=0.3107
+    avg_cogs_per_unit_lag365: na=365, mean=4482.8448
+    avg_cogs_per_unit_roll90: na=1, mean=4154.0973
+/Users/macaz/DATATHON-VINUNI/datathon-2026-round-1/build_v5_features.py:98: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  out[c] = out[c].fillna(method='bfill').fillna(0)
+
+Merging with v3_pattern...
+v3 cols: 136 → v5 cols: 148 (added 12 new)
+New cols: ['n_signups_lag365', 'n_signups_roll90', 'n_unique_buyers_lag365', 'n_unique_buyers_roll90', 'pct_female_buyers_lag365', 'pct_female_buyers_roll90', 'pct_streetwear_share_lag365', 'pct_streetwear_share_roll90', 'pct_outdoor_share_lag365', 'pct_outdoor_share_roll90', 'avg_cogs_per_unit_lag365', 'avg_cogs_per_unit_roll90']
+
+✓ Saved enriched_features_v5_pattern.pkl in 10.2s total

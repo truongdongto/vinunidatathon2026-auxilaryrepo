@@ -1,0 +1,107 @@
+=== Training v38_pattern (v3 promo + aggressively pruned 101 features) ===
+Loaded 4381 rows, 104 cols
+Features: 101
+Train: (3103, 101), Val: (184, 101), Full: (3287, 101), Test: (548, 101)
+
+[1] Training Ridge (both targets)...
+  Ridge val (alpha_R=10.0, alpha_C=10.0) in 0.2s
+  Ridge full done in 0.3s
+  [ckpt] saved ml_v38_pattern_ckpt.npz
+
+[2] Training LGBM (both targets)...
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+  lgb_11 done (7.0s)
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+  lgb_22 done (12.7s)
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+  lgb_33 done (17.9s)
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+  lgb_44 done (22.3s)
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+/Users/macaz/miniconda3/envs/env-3.10/lib/python3.10/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but LGBMRegressor was fitted with feature names
+  warnings.warn(
+  lgb_55 done (25.6s)
+  [ckpt] saved ml_v38_pattern_ckpt.npz
+
+[3] Training XGB (both targets)...
+  xgb_101 done (18.6s)
+  xgb_202 done (34.3s)
+  xgb_303 done (48.8s)
+  xgb_404 done (63.7s)
+  xgb_505 done (84.2s)
+  [ckpt] saved ml_v38_pattern_ckpt.npz
+
+[4] Training CatBoost (both targets)...
+  cb_7 done (26.3s)
+  cb_17 done (50.5s)
+  cb_27 done (77.3s)
+  [ckpt] saved ml_v38_pattern_ckpt.npz
+
+[5] Combining into final preds file...
+
+Per-model val MAE Revenue:
+  lgb_11: 445,080
+  lgb_22: 443,113
+  lgb_33: 442,852
+  lgb_44: 435,736
+  lgb_55: 433,709
+  xgb_101: 440,777
+  xgb_202: 439,168
+  xgb_303: 452,917
+  xgb_404: 447,396
+  xgb_505: 456,762
+  cb_7: 422,925
+  cb_17: 437,866
+  cb_27: 429,329
+  ridge: 499,414
+
+Per-model val MAE COGS:
+  lgb_11: 384,714
+  lgb_22: 388,216
+  lgb_33: 387,953
+  lgb_44: 387,791
+  lgb_55: 401,543
+  xgb_101: 401,156
+  xgb_202: 400,453
+  xgb_303: 406,537
+  xgb_404: 396,213
+  xgb_505: 397,874
+  cb_7: 389,570
+  cb_17: 384,627
+  cb_27: 391,461
+  ridge: 429,245
+
+✓ Saved ml_v38_pattern_preds.npz (total time 188.1s)

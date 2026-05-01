@@ -1,0 +1,192 @@
+
+=== Feature importance v33_safe ===
+
+--- Revenue (top 30) ---
+   1. rev_lag_1                                  40,318.4   
+   2. cogs_lag_1                                 13,394.0   
+   3. climo_rev_norm                             11,849.2   
+   4. climo_cogs_norm                             6,059.0   
+   5. rev_lag_7                                   5,538.6   
+   6. cogs_lag_28                                 4,483.8   
+   7. rev_lag_730                                 4,387.8   
+   8. page_views_lag365                           4,373.4   
+   9. n_shipments_lag365                          4,290.1   
+  10. cogs_lag_365                                4,251.7   
+  11. cogs_growth_1yr                             4,072.1   
+  12. avg_unit_price_lag365                       4,070.7   
+  13. cogs_lag_7                                  3,996.8   
+  14. cogs_lag_30                                 3,982.8   
+  15. rev_lag_14                                  3,903.6   
+  16. rev_growth_1yr                              3,873.7   
+  17. rev_lag_28                                  3,822.4   
+  18. cogs_lag_730                                3,772.9   
+  19. cogs_yoy_diff                               3,672.0   
+  20. cogs_lag_14                                 3,662.6   
+  21. dm_cogs_norm                                3,562.2   
+  22. rev_lag_30                                  3,529.3   
+  23. cogs_rollstd7                               3,444.8   
+  24. rev_roll7                                   3,377.2   
+  25. rev_rollstd7                                3,315.9   
+  26. rev_weekly_trend                            3,301.4   
+  27. cogs_weekly_trend                           3,189.8   
+  28. rev_lag_365                                 3,093.0   
+  29. n_reviews_lag365                            2,998.9   
+  30. n_items_lag365                              2,983.7   
+
+--- Revenue promo features rank ---
+  rank 105/133: is_in_any_promo                     imp=46.8
+  rank 111/133: n_active_promos                     imp=6.3
+  rank  97/133: max_discount_pct                    imp=91.2
+  rank  79/133: days_into_promo                     imp=858.9
+  rank  73/133: days_until_promo_ends               imp=1,196.3
+  rank 109/133: is_spring_sale                      imp=9.6
+  rank 117/133: is_midyear_sale                     imp=0.0
+  rank 108/133: is_fall_sale                        imp=15.7
+  rank 116/133: is_yearend_sale                     imp=0.0
+  rank 112/133: is_rural_sale                       imp=5.4
+  rank  91/133: is_urban_sale                       imp=414.0
+  rank 101/133: is_promo_start                      imp=67.5
+  rank  42/133: days_since_last_promo               imp=2,175.2
+
+--- COGS (top 30) ---
+   1. cogs_lag_1                                 43,355.7   
+   2. rev_lag_1                                  13,839.3   
+   3. climo_cogs_norm                            13,407.6   
+   4. climo_rev_norm                              7,621.5   
+   5. cogs_lag_7                                  6,786.5   
+   6. cogs_lag_28                                 6,365.6   
+   7. page_views_lag365                           6,115.6   
+   8. cogs_growth_1yr                             6,094.7   
+   9. n_shipments_lag365                          6,079.3   
+  10. cogs_lag_30                                 6,003.8   
+  11. cogs_lag_14                                 5,984.6   
+  12. cogs_lag_365                                5,948.8   
+  13. rev_lag_730                                 5,870.7   
+  14. avg_unit_price_lag365                       5,699.0   
+  15. rev_lag_7                                   5,665.2   
+  16. rev_lag_28                                  5,570.6   
+  17. rev_growth_1yr                              5,422.5   
+  18. cogs_yoy_diff                               5,354.4   
+  19. cogs_lag_730                                5,344.4   
+  20. rev_lag_30                                  5,208.3   
+  21. rev_rollstd7                                5,119.0   
+  22. rev_lag_14                                  5,071.0   
+  23. rev_weekly_trend                            5,022.6   
+  24. cogs_rollstd7                               4,930.3   
+  25. cogs_weekly_trend                           4,876.4   
+  26. dm_cogs_norm                                4,680.9   
+  27. n_orders_lag365                             4,534.9   
+  28. cogs_roll7                                  4,507.5   
+  29. rev_lag_365                                 4,351.0   
+  30. n_items_lag365                              4,281.8   
+
+--- COGS promo features rank ---
+  rank 105/133: is_in_any_promo                     imp=43.7
+  rank 111/133: n_active_promos                     imp=10.1
+  rank  96/133: max_discount_pct                    imp=150.5
+  rank  86/133: days_into_promo                     imp=1,086.4
+  rank  84/133: days_until_promo_ends               imp=1,168.9
+  rank 114/133: is_spring_sale                      imp=4.5
+  rank 112/133: is_midyear_sale                     imp=6.2
+  rank 109/133: is_fall_sale                        imp=14.0
+  rank 116/133: is_yearend_sale                     imp=2.9
+  rank 110/133: is_rural_sale                       imp=10.1
+  rank 108/133: is_urban_sale                       imp=14.0
+  rank 103/133: is_promo_start                      imp=63.4
+  rank  43/133: days_since_last_promo               imp=3,136.9
+
+=== Feature importance v33_pattern ===
+
+--- Revenue (top 30) ---
+   1. rev_lag_1                                  40,318.4   
+   2. cogs_lag_1                                 13,394.0   
+   3. climo_rev_norm                             11,849.2   
+   4. climo_cogs_norm                             6,059.0   
+   5. rev_lag_7                                   5,538.6   
+   6. cogs_lag_28                                 4,483.8   
+   7. rev_lag_730                                 4,387.8   
+   8. page_views_lag365                           4,373.4   
+   9. n_shipments_lag365                          4,290.1   
+  10. cogs_lag_365                                4,251.7   
+  11. cogs_growth_1yr                             4,072.1   
+  12. avg_unit_price_lag365                       4,070.7   
+  13. cogs_lag_7                                  3,996.8   
+  14. cogs_lag_30                                 3,982.8   
+  15. rev_lag_14                                  3,903.6   
+  16. rev_growth_1yr                              3,873.7   
+  17. rev_lag_28                                  3,822.4   
+  18. cogs_lag_730                                3,772.9   
+  19. cogs_yoy_diff                               3,672.0   
+  20. cogs_lag_14                                 3,662.6   
+  21. dm_cogs_norm                                3,562.2   
+  22. rev_lag_30                                  3,529.3   
+  23. cogs_rollstd7                               3,444.8   
+  24. rev_roll7                                   3,377.2   
+  25. rev_rollstd7                                3,315.9   
+  26. rev_weekly_trend                            3,301.4   
+  27. cogs_weekly_trend                           3,189.8   
+  28. rev_lag_365                                 3,093.0   
+  29. n_reviews_lag365                            2,998.9   
+  30. n_items_lag365                              2,983.7   
+
+--- Revenue promo features rank ---
+  rank 105/133: is_in_any_promo                     imp=46.8
+  rank 111/133: n_active_promos                     imp=6.3
+  rank  97/133: max_discount_pct                    imp=91.2
+  rank  79/133: days_into_promo                     imp=858.9
+  rank  73/133: days_until_promo_ends               imp=1,196.3
+  rank 109/133: is_spring_sale                      imp=9.6
+  rank 117/133: is_midyear_sale                     imp=0.0
+  rank 108/133: is_fall_sale                        imp=15.7
+  rank 116/133: is_yearend_sale                     imp=0.0
+  rank 112/133: is_rural_sale                       imp=5.4
+  rank  91/133: is_urban_sale                       imp=414.0
+  rank 101/133: is_promo_start                      imp=67.5
+  rank  42/133: days_since_last_promo               imp=2,175.2
+
+--- COGS (top 30) ---
+   1. cogs_lag_1                                 43,355.7   
+   2. rev_lag_1                                  13,839.3   
+   3. climo_cogs_norm                            13,407.6   
+   4. climo_rev_norm                              7,621.5   
+   5. cogs_lag_7                                  6,786.5   
+   6. cogs_lag_28                                 6,365.6   
+   7. page_views_lag365                           6,115.6   
+   8. cogs_growth_1yr                             6,094.7   
+   9. n_shipments_lag365                          6,079.3   
+  10. cogs_lag_30                                 6,003.8   
+  11. cogs_lag_14                                 5,984.6   
+  12. cogs_lag_365                                5,948.8   
+  13. rev_lag_730                                 5,870.7   
+  14. avg_unit_price_lag365                       5,699.0   
+  15. rev_lag_7                                   5,665.2   
+  16. rev_lag_28                                  5,570.6   
+  17. rev_growth_1yr                              5,422.5   
+  18. cogs_yoy_diff                               5,354.4   
+  19. cogs_lag_730                                5,344.4   
+  20. rev_lag_30                                  5,208.3   
+  21. rev_rollstd7                                5,119.0   
+  22. rev_lag_14                                  5,071.0   
+  23. rev_weekly_trend                            5,022.6   
+  24. cogs_rollstd7                               4,930.3   
+  25. cogs_weekly_trend                           4,876.4   
+  26. dm_cogs_norm                                4,680.9   
+  27. n_orders_lag365                             4,534.9   
+  28. cogs_roll7                                  4,507.5   
+  29. rev_lag_365                                 4,351.0   
+  30. n_items_lag365                              4,281.8   
+
+--- COGS promo features rank ---
+  rank 105/133: is_in_any_promo                     imp=43.7
+  rank 111/133: n_active_promos                     imp=10.1
+  rank  96/133: max_discount_pct                    imp=150.5
+  rank  86/133: days_into_promo                     imp=1,086.4
+  rank  84/133: days_until_promo_ends               imp=1,168.9
+  rank 114/133: is_spring_sale                      imp=4.5
+  rank 112/133: is_midyear_sale                     imp=6.2
+  rank 109/133: is_fall_sale                        imp=14.0
+  rank 116/133: is_yearend_sale                     imp=2.9
+  rank 110/133: is_rural_sale                       imp=10.1
+  rank 108/133: is_urban_sale                       imp=14.0
+  rank 103/133: is_promo_start                      imp=63.4
+  rank  43/133: days_since_last_promo               imp=3,136.9

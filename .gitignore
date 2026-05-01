@@ -1,16 +1,11 @@
-# --- Thư mục theo README: không nên đẩy lên GitHub ---
-
-# Log / metadata huấn luyện CatBoost (tạo lại khi train)
 catboost_info/
 
-# Jupyter / IPython / Matplotlib cục bộ (history, cache, profile — không chia sẻ trên repo)
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 **/.ipython/
 .mpl/
 .home/
 
-# --- Python ---
 __pycache__/
 *.py[cod]
 *$py.class
@@ -19,12 +14,10 @@ venv/
 .venv/
 env/
 
-# --- Môi trường & bí mật ---
 .env
 .env.*
 !.env.example
 
-# --- Hệ điều hành & IDE ---
 .DS_Store
 Thumbs.db
 .idea/
